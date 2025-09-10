@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+body{
+    background-color: #fff4ed;
+}
+h1{
+    color: #052a4d;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    padding-left: 5%;
+    padding-top: 5;
+    
+}
+h2{
+    color: #0f81ef;
+}
+nav{
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+#sec1{
+    background-image: url(https://raw.githubusercontent.com/abijey2005/Travel-agency/refs/heads/main/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+.w{
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+.q{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 50%;
+}
+.q a{
+    text-decoration: none;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    color: #0f81ef;
+    font-weight: 500;
+}
+.one{
+    width: 50%;
+    height: 100%;
+}
+.two{
+     width: 50%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    overflow-x: hidden;
+
+    & h1{
+        color: aqua;
+        font-size: 4rem;
+    }
+    
+   
+}
+p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.8rem;
+}
+
+#sec2{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
